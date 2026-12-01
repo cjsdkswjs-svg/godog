@@ -1,0 +1,6 @@
+{
+  "name": "고독사 감지 가상 실험실",
+  "description": "고정 시드 난수 시뮬레이션을 통해 단일 전력·조도 센서(시스템 A)와 개인 패턴 학습 다중 센서(시스템 B)의 고독사 감지 성능을 비교하는 가상 실험실입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
